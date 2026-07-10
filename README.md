@@ -20,6 +20,9 @@
 4.Covers sales, profit, quantity, shipping, and order dates.
 5.Includes product categories, sub-categories, and customer segments.
 6.Used to analyze global retail business performance and profitability.
+##  Power BI Dashboard File
+
+[📊 Retail Sales Performance Dashboard (.pbix)](https://github.com/Ezhilarasi-123/PowerBI_Miniproject-1/blob/main/Miniproject%201%20DA%20(1).pbix)
 
 # Business Questions Answered (6 Points)
 1.Which region generates the highest sales and profit?
