@@ -40,8 +40,9 @@
 4.Visualizes sales and profit across different business dimensions.
 5.Enables quick comparison of products, regions, and customer segments.
 6.Supports interactive business analysis for management decisions.
-https://github.com/Ezhilarasi-123/PowerBI_Miniproject-1/blob/main/Screenshot%202026-06-28%20201029.png
 
+
+![Retail Sales Performance Dashboard - Page 1](https://raw.githubusercontent.com/Ezhilarasi-123/PowerBI_Miniproject-1/main/Screenshot%202026-06-28%20201029.png)
 
 ![Retail Sales Performance Dashboard - Page 2](https://raw.githubusercontent.com/Ezhilarasi-123/PowerBI_Miniproject-1/main/Screenshot%202026-06-28%20201040.png)
 
@@ -52,7 +53,8 @@ https://github.com/Ezhilarasi-123/PowerBI_Miniproject-1/blob/main/Screenshot%202
 4.Designed KPI cards to display overall business performance.
 5.Built interactive charts, maps, bar charts, line charts, and donut charts.
 6.Published a professional Power BI dashboard with interactive slicers.
-https://github.com/Ezhilarasi-123/PowerBI_Miniproject-1/blob/main/Screenshot%202026-06-28%20201029.png
+
+![Retail Sales Performance Dashboard - Page 1](https://raw.githubusercontent.com/Ezhilarasi-123/PowerBI_Miniproject-1/main/Screenshot%202026-06-28%20201029.png)
 
 ![Retail Sales Performance Dashboard - Page 2](https://raw.githubusercontent.com/Ezhilarasi-123/PowerBI_Miniproject-1/main/Screenshot%202026-06-28%20201040.png)
 # Project Insights (6 Points)
@@ -70,9 +72,10 @@ https://github.com/Ezhilarasi-123/PowerBI_Miniproject-1/blob/main/Screenshot%202
 4.Data Modeling
 5.Interactive Visualizations
 6.Slicers & KPI Cards
-https://github.com/Ezhilarasi-123/PowerBI_Miniproject-1/blob/main/Screenshot%202026-06-28%20201029.png
 
-![Retail Sales Performance Dashboa(https://raw.githubusercontent.com/Ezhilarasi-123/PowerBI_Miniproject-1/main/Screenshot%202026-06-28%20201040.png)
+![Retail Sales Performance Dashboard - Page 1](https://raw.githubusercontent.com/Ezhilarasi-123/PowerBI_Miniproject-1/main/Screenshot%202026-06-28%20201029.png)
+
+![Retail Sales Performance Dashboard - Page 2](https://raw.githubusercontent.com/Ezhilarasi-123/PowerBI_Miniproject-1/main/Screenshot%202026-06-28%20201040.png)
 
 # Project Conclusion
 
