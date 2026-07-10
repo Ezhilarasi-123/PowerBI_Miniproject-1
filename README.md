@@ -13,6 +13,7 @@
 
 6.Build an interactive Power BI dashboard for business decision-making.
 
+
 # Dataset Used (6 Points)
 1.Dataset Name: Global Superstore Sales Dataset.
 2.Contains approximately 25,000 order records from multiple countries.
@@ -39,6 +40,10 @@
 4.Visualizes sales and profit across different business dimensions.
 5.Enables quick comparison of products, regions, and customer segments.
 6.Supports interactive business analysis for management decisions.
+https://github.com/Ezhilarasi-123/PowerBI_Miniproject-1/blob/main/Screenshot%202026-06-28%20201029.png
+
+
+![Retail Sales Performance Dashboard - Page 2](https://raw.githubusercontent.com/Ezhilarasi-123/PowerBI_Miniproject-1/main/Screenshot%202026-06-28%20201040.png)
 
 # Project Process (6 Points)
 1.Imported the Global Superstore Sales dataset into Power BI.
@@ -47,7 +52,9 @@
 4.Designed KPI cards to display overall business performance.
 5.Built interactive charts, maps, bar charts, line charts, and donut charts.
 6.Published a professional Power BI dashboard with interactive slicers.
+https://github.com/Ezhilarasi-123/PowerBI_Miniproject-1/blob/main/Screenshot%202026-06-28%20201029.png
 
+![Retail Sales Performance Dashboard - Page 2](https://raw.githubusercontent.com/Ezhilarasi-123/PowerBI_Miniproject-1/main/Screenshot%202026-06-28%20201040.png)
 # Project Insights (6 Points)
 1.Total business sales reached approximately 13 Million with 1 Million total profit.
 2.The Central Region generated the highest overall sales and profit.
@@ -63,6 +70,9 @@
 4.Data Modeling
 5.Interactive Visualizations
 6.Slicers & KPI Cards
+https://github.com/Ezhilarasi-123/PowerBI_Miniproject-1/blob/main/Screenshot%202026-06-28%20201029.png
+
+![Retail Sales Performance Dashboa(https://raw.githubusercontent.com/Ezhilarasi-123/PowerBI_Miniproject-1/main/Screenshot%202026-06-28%20201040.png)
 
 # Project Conclusion
 
